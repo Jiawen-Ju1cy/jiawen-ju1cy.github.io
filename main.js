@@ -23,10 +23,6 @@ function openPanel(html){
 }
 $('.close').onclick=()=>dlg.close();
 dlg.onclick=e=>{if(e.target===dlg){const b=dlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dlg.close()}};
-all('[data-filter]').forEach(f=>f.onclick=()=>{
- all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b===f));
- all('.card').forEach(card=>card.hidden=f.dataset.filter!=='all'&&!card.dataset.groups.split(' ').includes(f.dataset.filter))
-});
 all('button.card').forEach(card=>card.onclick=()=>{
  const [tag,a,b]=projects[card.dataset.id];
  openPanel('<div class="'+card.firstElementChild.className+'"></div><div class="detail"><h2 id="dialog-title">'+card.querySelector('strong').textContent+'</h2><small>'+tag+'</small><p>'+a+'</p><p>'+b+'</p></div>')
