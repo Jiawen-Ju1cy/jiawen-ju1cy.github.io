@@ -1,66 +1,61 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090c10">
-<title>Jiawen Zhang · 个人主页</title>
-<meta name="description" content="Jiawen Zhang，加州大学圣迭戈分校化学本科生。分子数据处理、有机光伏研究与独立游戏开发。">
+<title>Jiawen Zhang | Chemistry &amp; Code</title>
+<meta name="description" content="Jiawen Zhang studies chemistry at UC San Diego. Explore molecular data tools, organic photovoltaics and the mini game Running Cube.">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
-<script src="model.js" defer></script><script src="main.js" defer></script>
+<link rel="stylesheet" href="style.css?v=en1">
+<script src="main.js?v=en1" defer></script>
 </head>
 <body id="home">
 <svg xmlns="http://www.w3.org/2000/svg" hidden>
 <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.6" width="19" height="14.8" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
 <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6Q4 2 4 4v16q0 2 2 2h12q2 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></symbol>
 <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9A11.3 11.3 0 0 0 8.43 22.92c.57.11.78-.24.78-.54l-.02-2.1c-3.15.69-3.81-1.34-3.81-1.34-.52-1.3-1.26-1.65-1.26-1.65-1.03-.71.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.51-.29-5.15-1.26-5.15-5.6 0-1.24.44-2.25 1.17-3.05-.11-.29-.5-1.44.11-3 0 0 .96-.31 3.11 1.16a10.72 10.72 0 0 1 5.66 0c2.16-1.47 3.11-1.16 3.11-1.16.62 1.56.23 2.71.11 3a4.36 4.36 0 0 1 1.18 3.05c0 4.35-2.65 5.3-5.17 5.59.41.35.77 1.04.77 2.1v3.09c0 .3.2.66.78.54A11.3 11.3 0 0 0 12 .9Z"/></symbol>
-<symbol id="spin" viewBox="0 0 24 24"><path d="M8 8c-3.7.7-6 2.3-6 4.3C2 15 6.5 17 12 17s10-2 10-4.7C22 10 18.5 8 14 7.6M16.8 5l-3.1 2.6 2.5 3"/></symbol>
 <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
 <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></symbol>
 </svg>
 <header><div class="wrap bar">
-<a class="brand" href="#home" aria-label="Jiawen Zhang 首页"><img src="mark.svg" width="56" height="37" alt="JZ"></a>
-<nav aria-label="主导航" id="nav"><a href="#home" aria-current="location">首页</a><a href="#projects">项目</a><a href="#experience">经历</a><a href="#about">关于我</a></nav>
-<button class="btn top-contact" data-contact><svg><use href="#mail"/></svg>联系我</button>
-<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="导航菜单"><svg><path d="M3 7h18M3 16h18"/></svg></button>
+<a class="brand" href="#home" aria-label="Jiawen Zhang home"><img src="mark.svg" width="56" height="37" alt="JZ"></a>
+<nav aria-label="Main" id="nav"><a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+<button class="btn top-contact" data-contact><svg><use href="#mail"/></svg>Contact</button>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg><path d="M3 7h18M3 16h18"/></svg></button>
 </div></header>
 <main class="wrap">
-<section class="hero" aria-label="个人介绍">
+<section class="hero" aria-label="Introduction">
 <div class="intro">
-<div class="status"><i></i>正在寻找科研与实习机会</div>
+<div class="status"><i></i>Open to research and internships</div>
 <h1>Jiawen Zhang<span>.</span></h1>
-<p>加州大学圣迭戈分校（UC San Diego）化学本科生。<br>我用代码处理分子数据，也喜欢设计游戏玩法。</p>
-<div class="actions"><a class="btn primary" href="Jiawen-Zhang.pdf" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>查看简历</a><a class="btn" href="https://github.com/Jiawen-Ju1cy" target="_blank" rel="noopener"><svg><use href="#git"/></svg>GitHub</a></div>
+<p>I study chemistry at UC San Diego. I write code to process molecular data and build games with friends.</p>
+<div class="actions"><a class="btn primary" href="Jiawen-Zhang.pdf?v=en1" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>View résumé</a><a class="btn" href="https://github.com/Jiawen-Ju1cy" target="_blank" rel="noopener"><svg><use href="#git"/></svg>GitHub</a></div>
 </div>
-<figure>
-<div class="sky"></div><canvas tabindex="0" aria-label="阿司匹林分子模型。拖动或按方向键旋转，双击或按 Home 键复位。"></canvas>
-<figcaption><span>阿司匹林</span><span class="formula">C₉H₈O₄</span><button class="rotate" title="拖动旋转，点击复位" aria-label="复位分子视角"><svg><use href="#spin"/></svg><span>拖动旋转</span></button></figcaption>
-</figure>
 </section>
 <section class="part" id="projects">
-<div class="section-head"><h2>精选项目</h2><div class="filters" role="group" aria-label="筛选项目"><button aria-pressed="true" data-filter="all">全部</button><button aria-pressed="false" data-filter="research">科研</button><button aria-pressed="false" data-filter="code">编程</button></div></div>
+<div class="section-head"><h2>Selected projects</h2><div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-filter="all">All</button><button aria-pressed="false" data-filter="research">Research</button><button aria-pressed="false" data-filter="code">Code</button></div></div>
 <div class="cards">
-<button class="card" data-groups="research code" data-id="0"><span class="art one"></span><span class="info"><strong>分子分析与数据处理</strong><span>用 C++ 和 Open Babel 串联分子文件转换与后续分析。</span><small>中国海洋大学 · 科研项目</small></span></button>
-<button class="card" data-groups="research" data-id="1"><span class="art two"></span><span class="info"><strong>有机光伏与光污染防治</strong><span>研究有机太阳能板在减少光污染方面的应用潜力。</span><small>第一作者 · 2025</small></span></button>
-<button class="card" data-groups="code" data-id="2"><span class="art three"></span><span class="info"><strong>独立游戏开发</strong><span>从弹簧交互到碰撞判定，和团队一起打磨关卡体验。</span><small>团队项目 · 玩法编程</small></span></button>
+<button class="card" data-groups="research code" data-id="0"><span class="art one"></span><span class="info"><strong>Molecular Data Processing</strong><span>Converting molecular files with C++ and Open Babel.</span><small>Ocean University of China</small></span></button>
+<button class="card" data-groups="research" data-id="1"><span class="art two"></span><span class="info"><strong>Organic Photovoltaics</strong><span>Could organic solar panels help reduce light pollution?</span><small>First author · 2025</small></span></button>
+<a class="card" data-groups="code" href="game.html"><span class="art three"></span><span class="info"><strong>Mini Game</strong><span>Fun and frustrating.</span><small>Running Cube · Windows x64</small></span></a>
 </div>
 </section>
-<section class="part split" id="experience"><h2>教育与经历</h2>
+<section class="part split" id="experience"><h2>Education &amp;<br> experience</h2>
 <div class="rows">
-<article><div><h3>加州大学圣迭戈分校</h3><time>预计 2030 年 6 月毕业</time></div><p>化学专业 · 理学学士在读</p></article>
-<article><div><h3>中国海洋大学</h3><span>中国 · 青岛</span></div><p>参与分子分析研究，负责 C++ 代码开发和分子文件格式转换。项目结束后，课题组继续沿用这套处理流程。</p></article>
-<article><div><h3>Estoquee</h3><time>2022 年 7 月 – 8 月</time></div><p>在巴西圣保罗实习，参与亚马逊店铺运营，维护商品页面，用 Excel 整理商品信息和销售记录。</p></article>
-<details><summary>竞赛与荣誉</summary><ul>
-<li><b>2025</b>CCC 全国金奖、国际荣誉奖</li><li><b>2025</b>HiMCM 成功参赛奖</li><li><b>2024</b>HOSA 新星荣誉奖</li><li><b>2023</b>NOIP 全国三等奖</li><li><b>2022</b>WRC 算法挑战赛全国一等奖</li><li><b>2022</b>算法程序设计竞赛全国二等奖</li>
+<article><div><h3>University of California, San Diego</h3><time datetime="2030-06">Expected June 2030</time></div><p>B.S. in Chemistry, in progress</p></article>
+<article><div><h3>Ocean University of China</h3><span>Qingdao, China</span></div><p>I worked with Prof. Xu’s group on molecular analysis. I wrote C++ code to prepare data for the lab’s analysis tools. The group continued using the workflow after my project ended.</p></article>
+<article><div><h3>Estoquee</h3><span>July – August 2022</span></div><p>As an e-commerce operations intern in São Paulo, Brazil, I maintained Amazon listings and organized product information and sales records in Excel.</p></article>
+<details><summary>Honors and awards</summary><ul>
+<li><b>2025</b>CCC · National Gold and Honorable Award</li><li><b>2025</b>HiMCM · Successful Participant</li><li><b>2024</b>HOSA · Rising Star Honor</li><li><b>2023</b>NOIP · National Third Prize</li><li><b>2022</b>WRC Algorithm Challenge · National First Prize</li><li><b>2022</b>Algorithmic Programming Design Competition · National Second Prize</li>
 </ul></details>
 </div></section>
-<section class="part split" id="about"><h2>关于我</h2><div class="about">
-<p>在实验室和游戏里，我遇到过两类很具体的问题。怎样让不同软件读懂同一份分子数据？怎样让角色恰好在碰到弹簧时弹起？我喜欢把这些问题写成程序，反复测试，再一点点改进。</p>
-<p>学习之外，我喜欢打羽毛球、玩策略游戏，也关注 F1 赛事。我会说中文和英语，还在学葡萄牙语。</p>
+<section class="part split" id="about"><h2>About me</h2><div class="about">
+<p>In the lab, I wanted two programs to read the same molecule. In a game I made with a classmate, I wanted a cube to bounce the instant it touched a spring. Both projects got me hooked on testing small changes until the result feels right.</p>
+<p>Outside of class, I play badminton and strategy games and follow Formula 1. I speak Chinese and English, and I’m learning Portuguese.</p>
 <div class="skills"><span>C++</span><span>Python</span><span>Java</span><span>Open Babel</span><span>Git</span><span>Excel</span></div>
 </div></section>
 </main>
 <footer class="wrap"><span>© 2026 Jiawen Zhang</span><a href="mailto:deric.zjw@gmail.com"><svg><use href="#mail"/></svg>deric.zjw@gmail.com</a><a href="https://github.com/Jiawen-Ju1cy" rel="noopener" target="_blank">GitHub</a></footer>
-<dialog aria-labelledby="dialog-title"><button class="close" aria-label="关闭"><svg><use href="#cross"/></svg></button><div id="panel"></div></dialog>
+<dialog aria-labelledby="dialog-title"><button class="close" aria-label="Close"><svg><use href="#cross"/></svg></button><div id="panel"></div></dialog>
 </body></html>
