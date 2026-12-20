@@ -66,3 +66,24 @@ article div{gap:4px 18px}article div h3{width:100%}h2{font-size:1.45rem}footer{g
 [hidden]{display:none!important}
 @media(max-width:530px){.intro .actions{gap:10px}.status{font-size:.85rem}.info strong{font-size:1.17rem}}
 @media(max-width:375px){.intro .btn{padding-inline:10px;gap:6px;font-size:.85rem}.actions{flex-wrap:wrap}}
+
+.game-feature{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.game-feature:hover{transform:none}
+.game-shot{display:flex;align-items:center;flex:0 0 calc(50% - 11px);background:#17182a;overflow:hidden}
+.game-shot:focus-visible{outline-offset:-4px}
+.game-shot img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.game-copy{align-self:center;padding:clamp(22px,3vw,44px);color:var(--text);line-height:1.7}
+.game-copy h3{color:var(--ink);font-size:clamp(1.6rem,2.3vw,2rem);margin:4px 0 8px}
+.game-tech{color:var(--accent);font-size:.87rem;font-weight:500}
+.game-copy .actions{margin-top:20px;gap:12px;flex-wrap:wrap}
+.game-copy .btn{height:44px;padding-inline:17px;font-size:.95rem}
+@media(max-width:950px){
+  .game-feature{flex-direction:column}
+  .game-shot{flex:auto}
+  .game-shot img{height:auto}
+  .game-copy{padding:20px;width:100%}
+}
+@media(max-width:420px){
+  .game-copy .btn{padding-inline:10px;gap:6px;font-size:.86rem}
+  .game-copy .actions{gap:8px}
+}
